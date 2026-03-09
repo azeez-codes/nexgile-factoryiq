@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/azeez-codes/nexgile-factoryiq.git/static/css/main.df604024.css",
+    "main.js": "/azeez-codes/nexgile-factoryiq.git/static/js/main.cd68072b.js",
+    "index.html": "/azeez-codes/nexgile-factoryiq.git/index.html",
+    "main.df604024.css.map": "/azeez-codes/nexgile-factoryiq.git/static/css/main.df604024.css.map",
+    "main.cd68072b.js.map": "/azeez-codes/nexgile-factoryiq.git/static/js/main.cd68072b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df604024.css",
+    "static/js/main.cd68072b.js"
+  ]
+}
