@@ -1,7 +1,7 @@
 {
   "name": "nexgile-factoryiq",
   "version": "1.0.0",
-  "homepage": "https://github.com/azeez-codes/nexgile-factoryiq.git",
+  "homepage": "https://azeez-codes.github.io/nexgile-factoryiq",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",
