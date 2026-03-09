@@ -1,0 +1,116 @@
+:root {
+    --bg-base: #080c14;
+    --bg-surface: #0e1420;
+    --bg-raised: #141c2e;
+    --bg-card: #111827;
+    --bg-border: #1e2d45;
+    --bg-hover: #1a2438;
+    --text-primary: #eef2f8;
+    --text-secondary: #7e8fa8;
+    --text-muted: #3d4f68;
+    --accent-cyan: #00d4e0;
+    --accent-amber: #f5a623;
+    --accent-green: #22d472;
+    --accent-red: #f05252;
+    --accent-purple: #8b6cf7;
+    --accent-blue: #3d8ef8;
+    --accent-pink: #e85d9a;
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'IBM Plex Sans', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+    --sidebar-width: 256px;
+    --topbar-height: 60px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'IBM Plex Sans', sans-serif;
+    background: #080c14;
+    color: #eef2f8;
+    font-size: 14px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e2d45;
+    border-radius: 4px;
+}
+
+button {
+    font-family: 'IBM Plex Sans', sans-serif;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+ul {
+    list-style: none;
+}
+
+input {
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes glow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 20px rgba(0, 212, 224, 0.15);
+    }
+
+    50% {
+        box-shadow: 0 0 40px rgba(0, 212, 224, 0.35);
+    }
+}
